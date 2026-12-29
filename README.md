@@ -81,8 +81,15 @@ xlabel("Time (s)");
 ylabel("Amplitude");
 ~~~
 # TABULATION
+<img width="2304" height="1047" alt="1000116187" src="https://github.com/user-attachments/assets/2b6fc468-74cf-44ff-91b8-10dab32799d0" />
 
 # CALCULATION
+<img width="1407" height="2414" alt="1000116189" src="https://github.com/user-attachments/assets/7ab81f92-e42d-4d23-ab6a-94395602ecc4" />
+<img width="1522" height="2587" alt="1000116191" src="https://github.com/user-attachments/assets/5a039f24-2bf7-4e46-bb83-80ca91983389" />
+
+
 # MODEL GRAPH 
+<img width="2031" height="914" alt="1000116193" src="https://github.com/user-attachments/assets/8cb7dafb-d817-4c09-ab5f-2365bf548492" />
+
 # RESULT
 Thus, the Phase Modulation (PM) using was successfully generated using Scilab.
